@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="com.ibm.dfdl.launching.testParse">
+		<item key="ParserInputsFromFile" value="true"/>
+		<item key="SerializerInputsFromFile" value="true"/>
+		<item key="Encoding" value="UTF-8"/>
+		<item key="BinaryFloarRep" value="ieee"/>
+		<item key="ByteOrder" value="bigEndian"/>
+		<item key="RuntimeValidation" value="false"/>
+		<list key="ParserInputs">
+			<item value="C:\Users\veera\Downloads\xml_csv_messages\XML_2_CSV_ouptut.txt"/>
+		</list>
+		<list key="SerializerInputs">
+		</list>
+	</section>
+</section>

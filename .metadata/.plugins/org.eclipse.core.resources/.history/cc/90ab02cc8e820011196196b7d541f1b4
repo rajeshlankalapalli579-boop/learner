@@ -1,0 +1,46 @@
+
+
+CREATE COMPUTE MODULE  BOOLEAN
+	BEGIN
+		-- CALL CopyMessageHeaders();
+		-- CALL CopyEntireMessage();
+		DECLARE BillNumber,BillDate,BillTime,Name,Phone CHARACTER '';
+		CREATE FIELD OutputRoot.DFDL.BILLinfoDetails.header;
+		CREATE FIELD OutputRoot.DFDL.BILLinfoDetails.record;
+		DECLARE headerRef REFERENCE TO OutputRoot.DFDL.BillInfoDetails.header;
+		DECLARE recordRef REFERENCE TO OutputRoot.DFDL.BillInfoDetails.record;
+		DECLARE BILLInRef REFERENCE TO InputRoot.XMLNSC.BillInfo;
+		DECLARE BILLOutRef REFERENCE TO OutputRoot.DFDL.BILLinfoDetails;
+		CREATE LASTCHILD OF headerRef TYPE Name 'InvoiceNumber' VALUE 'InvoiceNumber';
+		CREATE LASTCHILD OF headerRef TYPE Name 'InvoiceDate' VALUE 'InvoiceDate';
+		CREATE LASTCHILD OF headerRef TYPE Name 'CashierName' VALUE 'CashierName';
+		CREATE LASTCHILD OF headerRef TYPE Name 'CustomerName' VALUE 'CustomerName';
+		CREATE LASTCHILD OF headerRef TYPE Name 'Customer_Phone' VALUE 'Customer_Phone';
+		CREATE LASTCHILD OF headerRef TYPE Name 'Category' VALUE 'Category';
+		CREATE LASTCHILD OF headerRef TYPE Name 'ProductName' VALUE 'ProductName';
+		CREATE LASTCHILD OF headerRef TYPE Name 'UnitPrice' VALUE 'UnitPrice';
+		CREATE LASTCHILD OF headerRef TYPE Name 'Quantity' VALUE 'Quantity';
+		SET BillNumber=BILLInRef.BillNumber;
+		SET BillDate=BILLInRef.BillDate;
+		SET BillTime=BILLInRef.BillTime;
+		SET Name=BILLInRef.Customer.Name;
+		SET Phone=BILLInRef.Customer.Phone;
+		DECLARE cartRef REFERENCE TO i
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		RETURN TRUE;
+	END;
+	
+
+	
+	END;
+END MODULE;

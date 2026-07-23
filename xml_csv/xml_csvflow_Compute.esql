@@ -1,0 +1,52 @@
+CREATE COMPUTE MODULE xml_csvflow_Compute
+	CREATE FUNCTION Main() RETURNS BOOLEAN
+	BEGIN
+		-- CALL CopyMessageHeaders();
+		-- CALL CopyEntireMessage();
+		DECLARE BillNumber,BillDate,BillTime,names,Phone CHARACTER '';
+		CREATE FIELD OutputRoot.DFDL.BILLinfoDetails.header;
+		CREATE FIELD OutputRoot.DFDL.BILLinfoDetails.record;
+		DECLARE headerRef REFERENCE TO OutputRoot.DFDL.BILLinfoDetails.header;
+		DECLARE recordRef REFERENCE TO OutputRoot.DFDL.BILLinfoDetails.record;
+		DECLARE BILLInRef REFERENCE TO InputRoot.XMLNSC.BillInfo;
+		DECLARE BILLOutRef REFERENCE TO OutputRoot.DFDL.BILLinfoDetails;
+		SET OutputRoot.Properties.MessageSet='{}xml2csvtransform}';
+		SET OutputRoot.Properties.MessageType='{}:BILLinfoDetails';
+		CREATE LASTCHILD OF headerRef TYPE NameValue NAME 'InvoiceNumber' VALUE 'InvoiceNumber';
+		CREATE LASTCHILD OF headerRef TYPE NameValue NAME 'InvoiceDate' VALUE 'InvoiceDate';
+		CREATE LASTCHILD OF headerRef TYPE NameValue NAME 'CashierName' VALUE 'CashierName';
+		CREATE LASTCHILD OF headerRef TYPE NameValue NAME 'CustomerName' VALUE 'CustomerName';
+		CREATE LASTCHILD OF headerRef TYPE NameValue NAME 'Customer_Phone' VALUE 'Customer_Phone';
+		CREATE LASTCHILD OF headerRef TYPE NameValue NAME 'Category' VALUE 'Category';
+		CREATE LASTCHILD OF headerRef TYPE NameValue NAME 'ProductName' VALUE 'ProductName';
+		CREATE LASTCHILD OF headerRef TYPE NameValue NAME 'UnitPrice' VALUE 'UnitPrice';
+		CREATE LASTCHILD OF headerRef TYPE NameValue NAME 'Quantity' VALUE 'Quantity';
+		SET BillNumber=BILLInRef.BillNumber;
+		SET BillDate=BILLInRef.BillDate;
+		SET BillTime=BILLInRef.BillTime;
+		SET names =BILLInRef.Customer.Name;
+		SET Phone=BILLInRef.Customer.Phone;
+		DECLARE count INTEGER ;
+		SET count=1;
+		DECLARE cartref  REFERENCE TO InputRoot.XMLNSC.BillInfo.CartItems[1];
+		WHILE(LASTMOVE(cartref)) DO
+		CREATE LASTCHILD OF BILLOutRef.record[1] TYPE NameValue NAME 'InvoiceNumber' VALUE BillNumber;
+		CREATE LASTCHILD OF BILLOutRef.record[1] TYPE NameValue NAME 'InvoiceDate' VALUE BillDate;
+		CREATE LASTCHILD OF BILLOutRef.record[1] TYPE NameValue NAME 'CashierName' VALUE BILLInRef.BillerDetails;
+		CREATE LASTCHILD OF BILLOutRef.record[1] TYPE NameValue NAME 'CustomerName' VALUE names;
+		CREATE LASTCHILD OF BILLOutRef.record[1] TYPE NameValue NAME 'Customer_Phone' VALUE Phone ;
+		CREATE LASTCHILD OF BILLOutRef.record[1] TYPE NameValue NAME 'Category' VALUE cartref.ProductName.Category;
+		CREATE LASTCHILD OF BILLOutRef.record[1] TYPE NameValue NAME 'UnitPrice' VALUE cartref.UnitPrice;
+		CREATE LASTCHILD OF BILLOutRef.record[1] TYPE NameValue NAME 'Quantity' VALUE cartref.Quantity;
+		SET count=count+1;
+		MOVE cartref NEXTSIBLING;
+	END WHILE;
+	RETURN TRUE;
+	END;
+	END MODULE;
+
+	
+	
+
+
+

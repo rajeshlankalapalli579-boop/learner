@@ -1,0 +1,34 @@
+/*EATE FUNCTION Main() RETURNS BOOLE*/
+	BEGIN
+		 CALL CopyMessageHeaders();
+		-- CALL CopyEntireMessage();
+		DECLARE inOperation CHARACTER InputRoot.JSON.Data.Request.Calculate;
+		DECLARE value1 INTEGER InputRoot.JSON.Data.Request.value1;
+		DECLARE value2 INTEGER InputRoot.JSON.Data.Request.value2;
+		IF UPPER(inOperation)='ADD' THEN
+			SET OutputRoot.JSON.Data.calculator.Response=ADD(value1,value2);
+		ELSEIF UPPER(inOperation)='SUBSTRACT'  THEN
+			SET OutputRoot.JSON.Data.calculator.Response=SUBSTRACTION(value1,value2);
+		ELSEIF UPPER(inOperation)='MULTIPLY' THEN
+			SET OutputRoot.JSON.Data.calculator.Response=Multiplication(value1,value2);
+		ELSEIF UPPER(inOperation)='DIVIDE' THEN
+			SET OutputRoot.JSON.Data.calculator.Response=Division(value1,value2);
+		ELSE
+			SET OutputRoot.JSON.Data.calculator.Response='Incorrect operation passed';
+		END IF;
+		RETURN TRUE;
+	END;
+
+	CREATE PROCEDURE CopyMessageHeaders() BEGIN
+		DECLARE I INTEGER 1;
+		DECLARE J INTEGER;
+		SET J = CARDINALITY(InputRoot.*[]);
+		WHILE I < J DO
+			SET OutputRoot.*[I] = InputRoot.*[I];
+			SET I = I + 1;
+		END WHILE;
+	END;
+
+	CREATE PROCEDURE CopyEntireMessage() BEGIN
+		SET OutputRoot = InputRoot;
+	END;

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><MessageBroker name="xml2csvtransform">
+  <XSDCollection href="platform:/resource/xml2csvtransform/BILLinfoDetails.xsd" prefix="" targetNamespace="">
+    <element href="platform:/resource/xml2csvtransform/BILLinfoDetails.xsd#//BILLinfoDetails;XSDElementDeclaration" name="BILLinfoDetails"/>
+  </XSDCollection>
+  <XSDCollection href="platform:/resource/xml2csvtransform/IBMdefined/CommaSeparatedFormat.xsd" prefix="tns" targetNamespace="http://www.ibm.com/dfdl/CommaSeparatedFormat"/>
+</MessageBroker>

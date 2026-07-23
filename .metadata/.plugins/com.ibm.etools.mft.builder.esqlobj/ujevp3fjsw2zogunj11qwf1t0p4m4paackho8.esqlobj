@@ -1,0 +1,24 @@
+/*EATE FUNCTION Main() RETURNS BOOLE*/
+	BEGIN
+		-- CALL CopyMessageHeaders();
+		-- CALL CopyEntireMessage();
+		SET OutputRoot.XMLNSC.MNC.name=InputRoot.XMLNSC.Company.name;
+		SET OutputRoot.XMLNSC.MNC.isMNC=InputRoot.XMLNSC.Company.isMNC;
+		SET OutputRoot.XMLNSC.MNC.country=InputRoot.XMLNSC.address.country;
+		SET OutputRoot.XMLNSC.MNC.pin=InputRoot.XMLNSC.address.pin;
+		RETURN TRUE;
+	END;
+
+	CREATE PROCEDURE CopyMessageHeaders() BEGIN
+		DECLARE I INTEGER 1;
+		DECLARE J INTEGER;
+		SET J = CARDINALITY(InputRoot.*[]);
+		WHILE I < J DO
+			SET OutputRoot.*[I] = InputRoot.*[I];
+			SET I = I + 1;
+		END WHILE;
+	END;
+
+	CREATE PROCEDURE CopyEntireMessage() BEGIN
+		SET OutputRoot = InputRoot;
+	END;

@@ -1,0 +1,18 @@
+/*EATE FUNCTION Main() RETURNS BOOLE*/
+	BEGIN
+		
+		
+		-- Copy the incoming original MQMD
+		DECLARE I INTEGER 1;
+		DECLARE J INTEGER CARDINALITY(InputRoot.*[]);
+		WHILE I < J DO
+			SET OutputRoot.*[I] = InputRoot.*[I];
+			SET I = I + 1;
+		END WHILE;
+		SET OutputRoot.MQMD.ReplyToQ ='replyq';
+		SET OutputRoot.MQMD.CorrelId = InputRoot.MQMD.MsgId;
+
+
+		RETURN TRUE;
+	END;
+

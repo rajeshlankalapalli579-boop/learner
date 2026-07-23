@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workingSetManager>
+<workingSet editPageId="org.eclipse.jdt.internal.ui.DynamicSourcesWorkingSet" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1783696562084_0" label="Java Main Sources" name="Java Main Sources"/>
+<workingSet editPageId="org.eclipse.jdt.internal.ui.DynamicSourcesWorkingSet" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1783696562090_1" label="Java Test Sources" name="Java Test Sources"/>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1783699198443_3" label="[shopapplication]" name="[shopapplication]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/shopapplication" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1783743321079_4" label="[fruitsapplication]" name="[fruitsapplication]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/fruitsapplication" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1783748782243_5" label="[seasonapplication]" name="[seasonapplication]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/seasonapplication" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1783750284367_6" label="[mncapplication]" name="[mncapplication]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/mncapplication" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1783757041914_7" label="[customerapplication]" name="[customerapplication]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/customerapplication" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1784127109056_8" label="[MQReqRep_Flows]" name="[MQReqRep_Flows]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/MQReqRep_Flows" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1784198550450_9" label="[emailtempelateapplication]" name="[emailtempelateapplication]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/emailtempelateapplication" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1784281044220_10" label="[xml2csvtransform]" name="[xml2csvtransform]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/xml2csvtransform" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1784282360594_11" label="[xml_csv]" name="[xml_csv]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/xml_csv" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1784619284788_13" label="[aggregationusinghttp]" name="[aggregationusinghttp]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/aggregationusinghttp" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1784697520588_14" label="[sampleapp]" name="[sampleapp]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/sampleapp" type="4"/>
+</workingSet>
+<workingSet editPageId="com.ibm.etools.mft.navigator.BrokerWorkingSet.AppLib" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1784711624969_20" label="[library_sh]" name="[library_sh]">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/library_sh" type="4"/>
+</workingSet>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1783700387203_4" label="Window Working Set" name="Aggregate for window 1783700387203"/>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1784297062639_12" label="Window Working Set" name="Aggregate for window 1784297062638"/>
+</workingSetManager>

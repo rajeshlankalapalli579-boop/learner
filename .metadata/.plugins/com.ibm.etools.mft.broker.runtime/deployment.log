@@ -1,0 +1,225 @@
+shopapplication.bar>>node>>server>>SUCCESS>>1783699605330
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783699605330
+BIP9326I<<The source 'shopapplication.bar' has been successfully deployed. <<1783699605330
+shopapplicationbarfile.bar>>node>>server>>SUCCESS>>1783702021454
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783702021454
+BIP9326I<<The source 'shopapplicationbarfile.bar' has been successfully deployed. <<1783702021454
+shopapplication.bar>>node>>server>>SUCCESS>>1783702642357
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783702642357
+BIP9326I<<The source 'shopapplication.bar' has been successfully deployed. <<1783702642357
+shopapplication.bar>>node>>server>>SUCCESS>>1783702911400
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783702911400
+BIP9326I<<The source 'shopapplication.bar' has been successfully deployed. <<1783702911400
+shopapplication.bar>>node>>server>>SUCCESS>>1783703288830
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783703288830
+BIP9326I<<The source 'shopapplication.bar' has been successfully deployed. <<1783703288830
+shopapplication.bar>>node>>server>>SUCCESS>>1783736923243
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783736923243
+BIP9326I<<The source 'shopapplication.bar' has been successfully deployed. <<1783736923243
+shopapplication.bar>>node>>server>>SUCCESS>>1783739013762
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783739013762
+BIP9326I<<The source 'shopapplication.bar' has been successfully deployed. <<1783739013762
+shopapplication.bar>>node>>server>>SUCCESS>>1783739736111
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783739736111
+BIP9326I<<The source 'shopapplication.bar' has been successfully deployed. <<1783739736111
+shopapplication.bar>>node>>server>>SUCCESS>>1783741333717
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783741333717
+BIP9326I<<The source 'shopapplication.bar' has been successfully deployed. <<1783741333717
+shopapplication.bar>>node>>server>>SUCCESS>>1783741962948
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783741962948
+BIP9326I<<The source 'shopapplication.bar' has been successfully deployed. <<1783741962948
+shopapplication.bar>>node>>server>>SUCCESS>>1783742578442
+BIP9332I<<Application 'shopapplication' has been created successfully. <<1783742578442
+BIP9326I<<The source 'shopapplication.bar' has been successfully deployed. <<1783742578442
+fruitsapplication.bar>>node>>server>>SUCCESS>>1783747303275
+BIP9331<<Successfully deployed 'C:/Users/veera/IBM/ACET12/Civils/BARfiles/fruitsapplication.bar' to integration server 'server' but the bar file contained no deployable resources <<1783747303275
+BIP9331I<<The source 'fruitsapplication.bar' has been successfully processed but contained no deployable resources. <<1783747303275
+fruitsapplication.bar>>node>>server>>SUCCESS>>1783747350867
+BIP9331<<Successfully deployed 'C:/Users/veera/IBM/ACET12/Civils/BARfiles/fruitsapplication.bar' to integration server 'server' but the bar file contained no deployable resources <<1783747350867
+BIP9331I<<The source 'fruitsapplication.bar' has been successfully processed but contained no deployable resources. <<1783747350867
+fruitsapplication.bar>>node>>server>>SUCCESS>>1783747371659
+BIP9331<<Successfully deployed 'C:/Users/veera/IBM/ACET12/Civils/BARfiles/fruitsapplication.bar' to integration server 'server' but the bar file contained no deployable resources <<1783747371659
+BIP9331I<<The source 'fruitsapplication.bar' has been successfully processed but contained no deployable resources. <<1783747371659
+fruitsapplication.bar>>node>>server>>SUCCESS>>1783747450535
+BIP9332I<<Application 'fruitsapplication' has been created successfully. <<1783747450535
+BIP9326I<<The source 'fruitsapplication.bar' has been successfully deployed. <<1783747450535
+fruitsapplication.bar>>node>>server>>SUCCESS>>1783747846293
+BIP9332I<<Application 'fruitsapplication' has been created successfully. <<1783747846293
+BIP9326I<<The source 'fruitsapplication.bar' has been successfully deployed. <<1783747846293
+seasonapplication.bar>>node>>server>>SUCCESS>>1783749545686
+BIP9332I<<Application 'seasonapplication' has been created successfully. <<1783749545686
+BIP9326I<<The source 'seasonapplication.bar' has been successfully deployed. <<1783749545686
+mncapplication.bar>>node>>server>>SUCCESS>>1783751884419
+BIP9332I<<Application 'mncapplication' has been created successfully. <<1783751884419
+BIP9326I<<The source 'mncapplication.bar' has been successfully deployed. <<1783751884419
+mncapplication.bar>>node>>server>>SUCCESS>>1783752869879
+BIP9332I<<Application 'mncapplication' has been created successfully. <<1783752869879
+BIP9326I<<The source 'mncapplication.bar' has been successfully deployed. <<1783752869879
+mncapplication.bar>>node>>server>>SUCCESS>>1783753094497
+BIP9332I<<Application 'mncapplication' has been created successfully. <<1783753094497
+BIP9326I<<The source 'mncapplication.bar' has been successfully deployed. <<1783753094497
+customerapplication.bar>>node>>server>>SUCCESS>>1783759527628
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783759527628
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783759527628
+customerapplication.bar>>node>>server>>SUCCESS>>1783760347337
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783760347337
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783760347337
+customerapplication.bar>>node>>server>>SUCCESS>>1783764503864
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783764503864
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783764503864
+customerapplication.bar>>node>>server>>SUCCESS>>1783764998495
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783764998495
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783764998495
+customerapplication.bar>>node>>server>>SUCCESS>>1783766792082
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783766792082
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783766792082
+customerapplication.bar>>node>>server>>SUCCESS>>1783771308607
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783771308607
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783771308607
+customerapplication.bar>>node>>server>>SUCCESS>>1783773856812
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783773856812
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783773856812
+customerapplication.bar>>node>>server>>SUCCESS>>1783774190168
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783774190168
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783774190168
+customerapplication.bar>>node>>server>>SUCCESS>>1783842959813
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783842959813
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783842959813
+customerapplication.bar>>node>>server>>SUCCESS>>1783843345319
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783843345319
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783843345319
+customerapplication.bar>>node>>server>>SUCCESS>>1783844406017
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783844406017
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783844406017
+customerapplication.bar>>node>>server>>SUCCESS>>1783844429377
+BIP9332I<<Application 'customerapplication' has been changed successfully. <<1783844429377
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783844429377
+customerapplication.bar>>node>>server>>SUCCESS>>1783845222322
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783845222322
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783845222322
+customerapplication.bar>>node>>server>>SUCCESS>>1783845503815
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783845503815
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783845503815
+customerapplication.bar>>node>>server>>WARNING>>1783846738878
+BIP4125E<<Failed to load ESQL file 'C:/ProgramData/IBM/MQSI/components/node/servers/server/run/customerapplication/invoicemessage_Compute.esql'. <<1783846738878
+BIP2401E<<(.invoicemessage_Compute.Main, 58.12) : Syntax error : expected ')' but found '<='. <<1783846738878
+BIP9320E<<Message Flow 'invoicemessage', 'invoicemessage' encountered a failure and could not start. <<1783846738878
+BIP4001E<<Syntax error in SQL statements in node '{0}'. <<1783846738878
+BIP4127E<<Failed to find ESQL module 'invoicemessage_Compute'. <<1783846738878
+BIP9333W<<Application 'customerapplication' has been created but contains errors which has prevented some resources from starting. <<1783846738878
+BIP1096E<<The source 'customerapplication.bar' has been deployed but there were one or more failures which may mean the deployed resources will be unable to execute. <<1783846738878
+customerapplication.bar>>node>>server>>SUCCESS>>1783848738476
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783848738476
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783848738476
+customerapplication.bar>>node>>server>>SUCCESS>>1783852802121
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783852802121
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783852802121
+customerapplication.bar>>node>>server>>SUCCESS>>1783860058754
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783860058754
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783860058754
+customerapplication.bar>>node>>server>>SUCCESS>>1783868640185
+BIP9332I<<Application 'customerapplication' has been created successfully. <<1783868640185
+BIP9326I<<The source 'customerapplication.bar' has been successfully deployed. <<1783868640185
+MQReqReo_Flows.bar>>node>>server>>SUCCESS>>1784177475169
+BIP9332I<<Application 'MQReqRep_Flows' has been created successfully. <<1784177475169
+BIP9326I<<The source 'MQReqReo_Flows.bar' has been successfully deployed. <<1784177475169
+MQReqRep_Flows.bar>>node>>server>>SUCCESS>>1784178060587
+BIP9332I<<Application 'MQReqRep_Flows' has been changed successfully. <<1784178060587
+BIP9326I<<The source 'MQReqRep_Flows.bar' has been successfully deployed. <<1784178060587
+MQReqRep_Flows.bar>>node>>server>>SUCCESS>>1784179836141
+BIP9332I<<Application 'MQReqRep_Flows' has been changed successfully. <<1784179836141
+BIP9326I<<The source 'MQReqRep_Flows.bar' has been successfully deployed. <<1784179836141
+emailtempelateapplication.bar>>node>>server>>SUCCESS>>1784202963948
+BIP9332I<<Application 'emailtempelateapplication' has been created successfully. <<1784202963948
+BIP9326I<<The source 'emailtempelateapplication.bar' has been successfully deployed. <<1784202963948
+emailtempelateapplication.bar>>node>>server>>SUCCESS>>1784203640207
+BIP9332I<<Application 'emailtempelateapplication' has been created successfully. <<1784203640207
+BIP9326I<<The source 'emailtempelateapplication.bar' has been successfully deployed. <<1784203640207
+emailtempelateapplication.bar>>node>>server>>SUCCESS>>1784203905672
+BIP9332I<<Application 'emailtempelateapplication' has been created successfully. <<1784203905672
+BIP9326I<<The source 'emailtempelateapplication.bar' has been successfully deployed. <<1784203905672
+emailtempelateapplication.bar>>node>>server>>SUCCESS>>1784211183327
+BIP9332I<<Application 'emailtempelateapplication' has been changed successfully. <<1784211183327
+BIP9326I<<The source 'emailtempelateapplication.bar' has been successfully deployed. <<1784211183327
+emailtempelateapplication.bar>>node>>test>>SUCCESS>>1784211525910
+BIP9332I<<Application 'emailtempelateapplication' has been created successfully. <<1784211525910
+BIP9326I<<The source 'emailtempelateapplication.bar' has been successfully deployed. <<1784211525910
+emailtempelateapplication.bar>>node>>server>>SUCCESS>>1784211593235
+BIP9332I<<Application 'emailtempelateapplication' has been created successfully. <<1784211593235
+BIP9326I<<The source 'emailtempelateapplication.bar' has been successfully deployed. <<1784211593235
+emailtempelateapplication.bar>>node>>server>>SUCCESS>>1784212394993
+BIP9332I<<Application 'emailtempelateapplication' has been created successfully. <<1784212394993
+BIP9326I<<The source 'emailtempelateapplication.bar' has been successfully deployed. <<1784212394993
+emailtempelateapplication.bar>>node>>server>>SUCCESS>>1784214135002
+BIP9332I<<Application 'emailtempelateapplication' has been changed successfully. <<1784214135002
+BIP9326I<<The source 'emailtempelateapplication.bar' has been successfully deployed. <<1784214135002
+xml2csvtransformbarfile.bar>>node>>server>>SUCCESS>>1784386970318
+BIP9332I<<SharedLibrary 'xml2csvtransform' has been created successfully. <<1784386970318
+BIP9332I<<Application 'xml_csv' has been created successfully. <<1784386970318
+BIP9326I<<The source 'xml2csvtransformbarfile.bar' has been successfully deployed. <<1784386970318
+aggregationusinghttp.bar>>node>>server>>WARNING>>1784630895824
+BIP9318E<<Request to 'PreSetupValidate' resource 'aggregationusinghttp', 'aggregationusinghttp' of type 'Application' failed. <<1784630895824
+BIP2432E<<(.dummyservices_Compute.Main, 5.55) : The correlation name 'Luftansa' is not valid. Those in scope are: Environment, InputLocalEnvironment, OutputLocalEnvironment, InputRoot, InputBody, InputProperties, OutputRoot, InputExceptionList, OutputExceptionList, InputDestinationList, OutputDestinationList. <<1784630895824
+BIP9333W<<Application 'aggregationusinghttp' has been created but contains errors which has prevented some resources from starting. <<1784630895824
+BIP1096E<<The source 'aggregationusinghttp.bar' has been deployed but there were one or more failures which may mean the deployed resources will be unable to execute. <<1784630895824
+aggregationusinghttp.bar>>node>>server>>WARNING>>1784631644211
+BIP9318E<<Request to 'PreSetupValidate' resource 'aggregationusinghttp', 'aggregationusinghttp' of type 'Application' failed. <<1784631644211
+BIP2432E<<(.dummyservices_Compute.Main, 5.55) : The correlation name 'Luftansa' is not valid. Those in scope are: Environment, InputLocalEnvironment, OutputLocalEnvironment, InputRoot, InputBody, InputProperties, OutputRoot, InputExceptionList, OutputExceptionList, InputDestinationList, OutputDestinationList. <<1784631644211
+BIP9333W<<Application 'aggregationusinghttp' has been changed but contains errors which has prevented some resources from starting. <<1784631644211
+BIP1096E<<The source 'aggregationusinghttp.bar' has been deployed but there were one or more failures which may mean the deployed resources will be unable to execute. <<1784631644211
+aggregationusinghttp.bar>>node>>server>>WARNING>>1784637524630
+BIP9318E<<Request to 'PreSetupValidate' resource 'aggregationusinghttp', 'aggregationusinghttp' of type 'Application' failed. <<1784637524630
+BIP2432E<<(.dummyservices_Compute.Main, 5.55) : The correlation name 'Luftansa' is not valid. Those in scope are: Environment, InputLocalEnvironment, OutputLocalEnvironment, InputRoot, InputBody, InputProperties, OutputRoot, InputExceptionList, OutputExceptionList, InputDestinationList, OutputDestinationList. <<1784637524630
+BIP9333W<<Application 'aggregationusinghttp' has been changed but contains errors which has prevented some resources from starting. <<1784637524630
+BIP1096E<<The source 'aggregationusinghttp.bar' has been deployed but there were one or more failures which may mean the deployed resources will be unable to execute. <<1784637524630
+aggregationusinghttp.bar>>node>>server>>WARNING>>1784637856748
+BIP9318E<<Request to 'PreSetupValidate' resource 'aggregationusinghttp', 'aggregationusinghttp' of type 'Application' failed. <<1784637856748
+BIP2432E<<(.dummyservices_Compute.Main, 5.55) : The correlation name 'Luftansa' is not valid. Those in scope are: Environment, InputLocalEnvironment, OutputLocalEnvironment, InputRoot, InputBody, InputProperties, OutputRoot, InputExceptionList, OutputExceptionList, InputDestinationList, OutputDestinationList. <<1784637856748
+BIP9333W<<Application 'aggregationusinghttp' has been changed but contains errors which has prevented some resources from starting. <<1784637856748
+BIP1096E<<The source 'aggregationusinghttp.bar' has been deployed but there were one or more failures which may mean the deployed resources will be unable to execute. <<1784637856748
+aggregationusinghttp.bar>>node>>server>>WARNING>>1784643735295
+BIP9318E<<Request to 'PreSetupValidate' resource 'aggregationusinghttp', 'aggregationusinghttp' of type 'Application' failed. <<1784643735295
+BIP2432E<<(.dummyservices_Compute.Main, 5.55) : The correlation name 'Luftansa' is not valid. Those in scope are: Environment, InputLocalEnvironment, OutputLocalEnvironment, InputRoot, InputBody, InputProperties, OutputRoot, InputExceptionList, OutputExceptionList, InputDestinationList, OutputDestinationList. <<1784643735295
+BIP9333W<<Application 'aggregationusinghttp' has been changed but contains errors which has prevented some resources from starting. <<1784643735295
+BIP1096E<<The source 'aggregationusinghttp.bar' has been deployed but there were one or more failures which may mean the deployed resources will be unable to execute. <<1784643735295
+aggregationusinghttp.bar>>node>>server>>WARNING>>1784646400208
+BIP9318E<<Request to 'PreSetupValidate' resource 'aggregationusinghttp', 'aggregationusinghttp' of type 'Application' failed. <<1784646400208
+BIP2432E<<(.dummyservices_Compute.Main, 5.55) : The correlation name 'Luftansa' is not valid. Those in scope are: Environment, InputLocalEnvironment, OutputLocalEnvironment, InputRoot, InputBody, InputProperties, OutputRoot, InputExceptionList, OutputExceptionList, InputDestinationList, OutputDestinationList. <<1784646400208
+BIP9333W<<Application 'aggregationusinghttp' has been changed but contains errors which has prevented some resources from starting. <<1784646400208
+BIP1096E<<The source 'aggregationusinghttp.bar' has been deployed but there were one or more failures which may mean the deployed resources will be unable to execute. <<1784646400208
+aggregationusinghttp.bar>>node>>server>>SUCCESS>>1784646562334
+BIP9332I<<Application 'aggregationusinghttp' has been created successfully. <<1784646562334
+BIP9326I<<The source 'aggregationusinghttp.bar' has been successfully deployed. <<1784646562334
+aggregationusinghttpbar.bar>>node>>server>>SUCCESS>>1784691503238
+BIP9332I<<Application 'aggregationusinghttp' has been changed successfully. <<1784691503238
+BIP9326I<<The source 'aggregationusinghttpbar.bar' has been successfully deployed. <<1784691503238
+aggregationusinghttpbar.bar>>node>>server>>SUCCESS>>1784692160229
+BIP9332I<<Application 'aggregationusinghttp' has been changed successfully. <<1784692160229
+BIP9326I<<The source 'aggregationusinghttpbar.bar' has been successfully deployed. <<1784692160229
+aggregationusinghttpbar.bar>>node>>server>>SUCCESS>>1784692770352
+BIP9332I<<Application 'aggregationusinghttp' has been changed successfully. <<1784692770352
+BIP9326I<<The source 'aggregationusinghttpbar.bar' has been successfully deployed. <<1784692770352
+sampleappbarfile.bar>>node>>server>>SUCCESS>>1784732980399
+BIP9332I<<SharedLibrary 'library_sh' has been created successfully. <<1784732980399
+BIP9332I<<Application 'sampleapp' has been created successfully. <<1784732980399
+BIP9332I<<SharedLibrary 'xml2csvtransform' has been created successfully. <<1784732980399
+BIP9326I<<The source 'sampleappbarfile.bar' has been successfully deployed. <<1784732980399
+aggregationusinghttp.bar>>node>>server>>SUCCESS>>1784735230537
+BIP9332I<<Application 'aggregationusinghttp' has been created successfully. <<1784735230537
+BIP9326I<<The source 'aggregationusinghttp.bar' has been successfully deployed. <<1784735230537
+sampleappbarfile.bar>>node>>server>>SUCCESS>>1784737969732
+BIP9332I<<SharedLibrary 'library_sh' has been created successfully. <<1784737969732
+BIP9332I<<Application 'sampleapp' has been created successfully. <<1784737969732
+BIP9332I<<SharedLibrary 'xml2csvtransform' has been created successfully. <<1784737969732
+BIP9326I<<The source 'sampleappbarfile.bar' has been successfully deployed. <<1784737969732
+sampleappbarfile.bar>>node>>server>>SUCCESS>>1784738161367
+BIP9332I<<SharedLibrary 'library_sh' has been created successfully. <<1784738161367
+BIP9332I<<Application 'sampleapp' has been created successfully. <<1784738161367
+BIP9332I<<SharedLibrary 'xml2csvtransform' has been created successfully. <<1784738161367
+BIP9326I<<The source 'sampleappbarfile.bar' has been successfully deployed. <<1784738161367
+aggregationusinghttp.bar>>node>>server>>SUCCESS>>1784738782911
+BIP9332I<<Application 'aggregationusinghttp' has been created successfully. <<1784738782911
+BIP9326I<<The source 'aggregationusinghttp.bar' has been successfully deployed. <<1784738782911
+aggregationusinghttp.bar>>node>>server>>SUCCESS>>1784778444491
+BIP9332I<<Application 'aggregationusinghttp' has been changed successfully. <<1784778444491
+BIP9326I<<The source 'aggregationusinghttp.bar' has been successfully deployed. <<1784778444491

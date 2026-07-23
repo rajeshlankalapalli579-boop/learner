@@ -1,0 +1,55 @@
+
+
+CREATE COMPUTE MODULE xml_2_csv_flow compute 
+	CREATE FUNCTION Main() RETURNS BOOLEAN
+	BEGIN
+		-- CALL CopyMessageHeaders();
+		-- CALL CopyEntireMessage();
+		DECLARE BillNumber,BillDate,BillTime,Name,Phone CHARACTER '';
+		CREATE FIELD OutputRoot.DFDL.BILLinfoDetails.header;
+		CREATE FIELD OutputRoot.DFDL.BILLinfoDetails.record;
+		DECLARE headerRef REFERENCE TO OutputRoot.DFDL.BILLinfoDetails.header;
+		DECLARE recordRef REFERENCE TO OutputRoot.DFDL.BILLinfoDetails.record;
+		DECLARE BILLInRef REFERENCE TO InputRoot.XMLNSC.BillInfo;
+		DECLARE BILLOutRef REFERENCE TO OutputRoot.DFDL.BILLinfoDetails;
+		CREATE LASTCHILD OF headerRef TYPE namevalue NAME 'InvoiceNumber' VALUE 'InvoiceNumber';
+		CREATE LASTCHILD OF headerRef TYPE Namevalue NAME 'InvoiceDate' VALUE 'InvoiceDate';
+		CREATE LASTCHILD OF headerRef TYPE Namevalue NAME 'CashierName' VALUE 'CashierName';
+		CREATE LASTCHILD OF headerRef TYPE Namevalue NAME 'CustomerName' VALUE 'CustomerName';
+		CREATE LASTCHILD OF headerRef TYPE Namevalue NAME 'Customer_Phone' VALUE 'Customer_Phone';
+		CREATE LASTCHILD OF headerRef TYPE Namevalue NAME 'Category' VALUE 'Category';
+		CREATE LASTCHILD OF headerRef TYPE Namevalue NAME 'ProductName' VALUE 'ProductName';
+		CREATE LASTCHILD OF headerRef TYPE Namevalue NAME 'UnitPrice' VALUE 'UnitPrice';
+		CREATE LASTCHILD OF headerRef TYPE namevalue NAME 'Quantity' VALUE 'Quantity';
+		SET BillNumber=BILLInRef.BillNumber;
+		SET BillDate=BILLInRef.BillDate;
+		SET BillTime=BILLInRef.BillTime;
+		SET Name =BILLInRef.Customer.Name;
+		SET Phone=BILLInRef.Customer.Phone;
+		DECLARE count INTEGER 1;
+		DECLARE cartref  REFERENCE TO InputRoot.XMLNSC.BillInfo.CartItems[1];
+		w  
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		RETURN TRUE;
+	END;
+	
+
+	
+	END;
+END MODULE;

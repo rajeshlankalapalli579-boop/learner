@@ -1,0 +1,32 @@
+/*EATE FUNCTION Main() RETURNS BOOLE*/
+	BEGIN
+		-- CALL CopyMessageHeaders();
+		-- CALL CopyEntireMessage();
+		SET OutputRoot.XMLNSC.Customer.CustomerID=InputRoot.XMLNSC.Invoice.InvoiceHeader.Customer.CustomerID;
+		SET OutputRoot.XMLNSC.Customer.Name=InputRoot.XMLNSC.Invoice.InvoiceHeader.Customer.Name;
+		SET OutputRoot.XMLNSC.Customer.Address.Street=InputRoot.XMLNSC.Invoice.InvoiceHeader.Customer.Address.Street;
+		SET OutputRoot.XMLNSC.Customer.Address.City=InputRoot.XMLNSC.Invoice.InvoiceHeader.Customer.Address.City;
+		SET OutputRoot.XMLNSC.Customer.Address.State=InputRoot.XMLNSC.Invoice.InvoiceHeader.Customer.Address.State;
+		IF  InputRoot.XMLNSC.Invoice.InvoiceHeader.Customer.Address.State='Andhra Pradesh' THEN
+			SET OutputRoot.XMLNSC.Customer.Address.PostalCode=InputRoot.XMLNSC.Invoice.InvoiceHeader.Customer.Address.PostalCode;
+		ELSE 
+			SET OutputRoot.XMLNSC.Customer.Address.Country=InputRoot.XMLNSC.Invoice.InvoiceHeader.Customer.Address.Country;
+		END IF;
+			
+	
+		RETURN TRUE;
+	END;
+
+	CREATE PROCEDURE CopyMessageHeaders() BEGIN
+		DECLARE I INTEGER 1;
+		DECLARE J INTEGER;
+		SET J = CARDINALITY(InputRoot.*[]);
+		WHILE I < J DO
+			SET OutputRoot.*[I] = InputRoot.*[I];
+			SET I = I + 1;
+		END WHILE;
+	END;
+
+	CREATE PROCEDURE CopyEntireMessage() BEGIN
+		SET OutputRoot = InputRoot;
+	END;
