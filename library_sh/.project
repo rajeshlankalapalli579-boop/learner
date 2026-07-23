@@ -3,7 +3,6 @@
 	<name>library_sh</name>
 	<comment></comment>
 	<projects>
-		<project>xml2csvtransform</project>
 	</projects>
 	<buildSpec>
 		<buildCommand>
