@@ -223,3 +223,24 @@ BIP9326I<<The source 'aggregationusinghttp.bar' has been successfully deployed. 
 aggregationusinghttp.bar>>node>>server>>SUCCESS>>1784778444491
 BIP9332I<<Application 'aggregationusinghttp' has been changed successfully. <<1784778444491
 BIP9326I<<The source 'aggregationusinghttp.bar' has been successfully deployed. <<1784778444491
+aggregationusingmq.bar>>node>>server>>SUCCESS>>1784873868992
+BIP9332I<<Application 'aggregationusingmq' has been created successfully. <<1784873868992
+BIP9326I<<The source 'aggregationusingmq.bar' has been successfully deployed. <<1784873868992
+aggregationusingmq.bar>>node>>server>>SUCCESS>>1784875872905
+BIP9332I<<Application 'aggregationusingmq' has been changed successfully. <<1784875872905
+BIP9326I<<The source 'aggregationusingmq.bar' has been successfully deployed. <<1784875872905
+aggregationusingmq.bar>>node>>server>>SUCCESS>>1784877474326
+BIP9332I<<Application 'aggregationusingmq' has been changed successfully. <<1784877474326
+BIP9326I<<The source 'aggregationusingmq.bar' has been successfully deployed. <<1784877474326
+aggregationusingmq.bar>>node>>server>>SUCCESS>>1784879738519
+BIP9332I<<Application 'aggregationusingmq' has been created successfully. <<1784879738519
+BIP9326I<<The source 'aggregationusingmq.bar' has been successfully deployed. <<1784879738519
+aggregationusingmq.bar>>node>>server>>SUCCESS>>1784882010422
+BIP9332I<<Application 'aggregationusingmq' has been changed successfully. <<1784882010422
+BIP9326I<<The source 'aggregationusingmq.bar' has been successfully deployed. <<1784882010422
+aggregationusingmq.bar>>node>>server>>SUCCESS>>1784882480380
+BIP9332I<<Application 'aggregationusingmq' has been changed successfully. <<1784882480380
+BIP9326I<<The source 'aggregationusingmq.bar' has been successfully deployed. <<1784882480380
+aggregationusingmq.bar>>node>>server>>SUCCESS>>1784884421349
+BIP9332I<<Application 'aggregationusingmq' has been changed successfully. <<1784884421349
+BIP9326I<<The source 'aggregationusingmq.bar' has been successfully deployed. <<1784884421349
